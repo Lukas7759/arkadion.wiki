@@ -4,6 +4,9 @@ Welcome to the arkadion wiki!
 
 ## Arkanoid by Bazyli 4.5 jun update
 
+repository of a screenshot the game
+https://github.com/Lukas7759/arknoid-screen
+
 This project is a modern take on the classic Arkanoid game, developed using Python and Pygame. The game includes features such as a shop system where players can purchase different balls and backgrounds, saving and loading game states, and a dynamic level progression system.
 
 ### Features
